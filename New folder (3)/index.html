@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اكتشف كلمة جديدة</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            text-align: center; 
+            padding: 50px; 
+            background: #f8f9fa;
+        }
+        h1 { color: #333; }
+        button { 
+            padding: 10px 20px; 
+            font-size: 16px; 
+            margin: 10px; 
+            cursor: pointer; 
+            border: none; 
+            border-radius: 8px; 
+            background-color: #007bff; 
+            color: white;
+        }
+        button:hover { background-color: #0056b3; }
+        select { 
+            padding: 5px; 
+            font-size: 16px; 
+            margin-top: 10px;
+        }
+        .word-box { 
+            margin-top: 30px; 
+            font-size: 26px; 
+            font-weight: bold; 
+            color: #222;
+        }
+        .meaning, .example { 
+            margin-top: 10px; 
+            font-size: 18px; 
+            color: #555; 
+        }
+        #speakBtn {
+            background-color: #28a745;
+        }
+        #speakBtn:hover {
+            background-color: #1e7e34;
+        }
+        #slowSpeakBtn {
+            background-color: #ffc107;
+            color: black;
+        }
+        #slowSpeakBtn:hover {
+            background-color: #e0a800;
+        }
+    </style>
+</head>
+<body>
+    <h1>📚 اكتشف كلمة جديدة!</h1>
+    <label for="level">اختر مستوى الصعوبة:</label>
+    <br>
+    <select id="level">
+        <option value="easy">سهل</option>
+        <option value="medium">متوسط</option>
+        <option value="hard">صعب</option>
+    </select>
+    <br>
+    <button id="newWordBtn">كلمة جديدة</button>
+    <button id="speakBtn">🔊 استمع</button>
+    <button id="slowSpeakBtn">🐢 استمع ببطء</button>
+
+    <div class="word-box" id="word"></div>
+    <div class="meaning" id="meaning"></div>
+    <div class="example" id="example"></div>
+
+    <!-- ربط ملف الجافاسكربت -->
+    <script src="script.js"></script>
+</body>
+</html>
